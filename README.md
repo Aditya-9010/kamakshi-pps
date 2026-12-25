@@ -109,6 +109,32 @@ Roll: 103 | Name: Yash | Marks: 90.00
 
 `assignment5.c` is the fully commented version of Assignment 3. It explains `fopen`, `fprintf`, `fgets`, and `fclose` and demonstrates the same input and output behavior.
 
+## Screenshots
+
+### Assignment 1A: Syntax Error Debugging
+
+![Assignment 1A screenshot](assets/screenshots/assignment1a.png)
+
+### Assignment 1B: Logical Error Debugging
+
+![Assignment 1B screenshot](assets/screenshots/assignment1b.png)
+
+### Assignment 1C: Infinite Loop Debugging
+
+![Assignment 1C screenshot](assets/screenshots/assignment1c.png)
+
+### Assignment 2: Basic File I/O
+
+![Assignment 2 screenshot](assets/screenshots/assignment2.png)
+
+### Assignment 3: Multiple Student Records
+
+![Assignment 3 screenshot](assets/screenshots/assignment3.png)
+
+### Assignment 5: AI-Documented Code
+
+![Assignment 5 screenshot](assets/screenshots/assignment5.png)
+
 ## How to Run
 
 1. Open any `.c` file in OnlineGDB, Programiz C Compiler, VS Code, or Code::Blocks.
